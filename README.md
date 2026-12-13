@@ -1,6 +1,6 @@
 [![Profile Views](https://komarev.com/ghpvc/?username=bad-sect0r&color=red&style=flat-square)](#)
 
-## 🔥 About Me
+## About Me
 I design and build security-focused software, distributed systems, and backend infrastructure.
 With 12+ years of engineering experience, my work spans software security, malware analysis, vulnerability intelligence, reverse engineering, backend architecture, and infrastructure engineering.
 I enjoy working at the intersection of **systems engineering and cybersecurity** — understanding how complex systems operate, identifying how they fail, and engineering solutions that make them more secure, reliable, and resilient.
@@ -10,7 +10,7 @@ I value understanding systems beyond their interfaces.
 Whether it's designing a distributed processing pipeline, investigating a suspicious executable, building reliable backend infrastructure, or analyzing an application's security boundaries, I believe good engineering requires understanding both how things work and how they can fail.
 I enjoy solving difficult technical problems, exploring unfamiliar technologies, and turning complex engineering challenges into practical solutions.
 
-## 🏆 Notable Projects
+## Notable Projects
 
 <img align='right' src='https://user-images.githubusercontent.com/5713670/87202985-820dcb80-c2b6-11ea-9f56-7ec461c497c3.gif' width='200"'>
 
@@ -19,36 +19,40 @@ I enjoy solving difficult technical problems, exploring unfamiliar technologies,
 - 🕵️ **Inspectrum:** malicious file spectrum detector (DNN + Steganography)
 - 👁️ **Accuro:** a software execution protection systems with FaceID authentication.
 - 📊 **Security Research & Tooling:** Development of reverse engineering utilities, executable analysis tools, software integrity verification systems, security monitoring pipelines, and cross-platform automation tooling.
-- 🦦 ...
+
+##### _Some professional projects and implementations are proprietary or subject to confidentiality obligations. Their public descriptions are intentionally limited to non-sensitive technical scope._
 
 <br>
 
-## 🚀 Technology Stack 🚀
+## Technology Stack
 
-#### 🔹 Languages & Development 🔹
+#### 🔹 Languages & Development
 [![Go, Python, C, Cpp, Bash, Powershell, Kotlin](https://skillicons.dev/icons?i=go,python,c,cpp,bash,powershell,kotlin&theme=dark)](#-languages--development)
 
-#### 🔹 Web development 🔹
-[![Go Echo, Python Django, RabbitMQ, GraphQL, React.js, Next.js, Nginx, Javascript, Typescript](https://skillicons.dev/icons?i=go,django,rabbitmq,graphql,react,nextjs,nginx,js,ts&theme=dark)](#-web--development)
+#### 🔹 Backend & Communication
+[![Go Echo, Python Django, RabbitMQ, GraphQL, Nginx](https://skillicons.dev/icons?i=go,django,rabbitmq,graphql,nginx&theme=dark)](#-web--development)
 
-#### 🔹 Databases & Storage🔹
+#### 🔹 Frontend
+[![React.js, Next.js, Javascript, Typescript](https://skillicons.dev/icons?i=react,nextjs,js,ts&theme=dark)](#-web--development)
+
+#### 🔹 Databases & Storage
 [![Postgres, Mysql, Mongodb, Redis](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis)](#-databases-i-use)
 
-#### 🔹 Observability 🔹
+#### 🔹 Observability
 [![Elasticsearch, Grafana, Prometheus](https://skillicons.dev/icons?i=elasticsearch,grafana,prometheus)](#-monitoring)
 
-#### 🔹 Infrastructure 🔹
+#### 🔹 Infrastructure
 [![Docker, Kubernetes, Kafka, Terraform, Git, Gitlab, Jenkins](https://skillicons.dev/icons?i=docker,kubernetes,kafka,terraform,git,gitlab,jenkins)](#-devops)
 
-#### 🔹 Operating System🔹
+#### 🔹 Operating System
 [![x](https://skillicons.dev/icons?i=arch,kali,debian,windows)](#-os-es-i-like)
 
-#### 🔹 Machine Learning 🔹
+#### 🔹 Machine Learning
 [![Tensorflow, Pytorch, Scikit-Learn, Opencv](https://skillicons.dev/icons?i=tensorflow,pytorch,scikitlearn,opencv)](#-machine-learning)
 
 <br>
 
-## 📊 Stats & Activity 📊
+## Stats & Activity
 </div>
 
 <!--START_SECTION:waka-->
@@ -124,7 +128,7 @@ C++                      1 repo              █░░░░░░░░░░�
 
 <br>
 
-## 📡 Contact Info
+## Contact Info
 
 [![Gmail](https://skillicons.dev/icons?i=gmail&theme=dark)](mailto:amir.m.amiirii@gmail.com)
 [![Linkedin](https://skillicons.dev/icons?i=linkedin&theme=dark)](https://linkedin.com/in/am-amiri)

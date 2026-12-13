@@ -1,25 +1,16 @@
-<div align="center">
-  <a href="#"><img src="https://readme-typing-svg.demolab.com/?lines=Cybersecurity+Researcher+| Malware+Analyst;Red+Team+Operator+|+Pentester;Security+Engineer+|+Secure+Application+Developer;Machine+Learning+Enthusiast;&font=Oxanium+Code&center=true&vCenter=true&width=700&height=30&duration=4000&pause=1000&color=FF0000&size=24"/></a>
-</div>
-
+### Security Engineer | Go | Backend & Distributed Systems | 
+[![Profile Views](https://komarev.com/ghpvc/?username=bad-sect0r&color=red&style=flat-square)](#) 
 <br>
 
-<div align="center">
-
-[![Profile Views](https://komarev.com/ghpvc/?username=bad-sect0r&color=red&style=flat-square)](#) [![GitHub Sponsors](https://img.shields.io/badge/sponsor-30363D?logo=GitHub-Sponsors&logoColor=#EA4AAA)](https://github.com/sponsors/bad-sect0r) [![Liberapay](https://img.shields.io/badge/Liberapay-F6C915?logo=liberapay&logoColor=black)](https://liberapay.com/bad-sect0r) [![Ko-Fi](https://img.shields.io/badge/Ko--fi-F16061?logo=ko-fi&logoColor=white)](https://ko-fi.com/bad_sect0r) [![Updated at](https://img.shields.io/github/last-commit/bad-sect0r/bad-sect0r)](#)
-
-</div>
-<br>
 <div align="center">
 
 ## 🔥 About Me 🔥
 
 </div>
 
-👋 Hey there! I'm **bad-sect0r**, a passionate **Cybersecurity Engineer** and **Developer** with expertise in **offensive security, malware analysis and AI-driven security solutions**.
-I love building **cutting-edge security tools**, and designing robust backend architectures. 🚀
-
-🔍 My journey spans **red teaming**, **penetration testing** and **developing cybersecurity tools**, alongside **backend development** for **security-driven scalable applications**.
+I design and build security-focused software, distributed systems, and backend infrastructure.
+With 12+ years of engineering experience, my work spans software security, malware analysis, vulnerability intelligence, reverse engineering, backend architecture, and infrastructure engineering.
+I enjoy working at the intersection of **systems engineering and cybersecurity** — understanding how complex systems operate, identifying how they fail, and engineering solutions that make them more secure, reliable, and resilient.
 
 <br>
 <div align="center">
@@ -72,6 +63,14 @@ I love building **cutting-edge security tools**, and designing robust backend ar
 [![Postgres, Mysql, Mongodb, Redis](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis)](#-databases-i-use)
 
 <br>
+
+### Engineering Philosophy
+
+I value understanding systems beyond their interfaces.
+
+Whether it's designing a distributed processing pipeline, investigating a suspicious executable, building reliable backend infrastructure, or analyzing an application's security boundaries, I believe good engineering requires understanding both how things work and how they can fail.
+
+I enjoy solving difficult technical problems, exploring unfamiliar technologies, and turning complex engineering challenges into practical solutions.
 
 ## 📊 GitHub Stats & Activity 📊
 
@@ -148,25 +147,18 @@ C++                      1 repo              █░░░░░░░░░░�
 
 > _**NOTE:** Top languages does not indicate my skill level or anything like that. It is just a metric of which languages have been hosted by me on GitHub based on the usage across repositories. There are others which I haven't put up on GitHub._
 
-<div align="center">
-  <a href="#-github-stats--activity"><img style="border-radius: 16px" src="https://github-readme-activity-graph.vercel.app/graph?username=bad-sect0r&theme=github" /></a>
-</div>
 <br>
-<div align="center">
-  <a href="#-github-stats--activity"><img align="center" src="https://github-profile-trophy.vercel.app/?username=bad-sect0r&theme=nord&no-frame=true&margin-w=15&margin-h=15&column=-1&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C"/></a>
-</div>
 
-<br>
 <div align="center">
 
 ## 📡 Contact Info 📡
 
-  <div>
+[![Gmail](https://skillicons.dev/icons?i=gmail&theme=dark)](mailto:amir.m.amiirii@gmail.com)
+[![Linkedin](https://skillicons.dev/icons?i=linkedin&theme=dark)](https://linkedin.com/in/am-amiri)
+[![Twitter](https://skillicons.dev/icons?i=twitter&theme=dark)](https://twitter.com/_xaMirx_)
 
-[![Gmail](https://skillicons.dev/icons?i=gmail&theme=dark)](mailto:amir.m.amiirii@gmail.com) [![Linkedin](https://skillicons.dev/icons?i=linkedin&theme=dark)](https://linkedin.com/in/am-amiri) [![Twitter](https://skillicons.dev/icons?i=twitter&theme=dark)](https://twitter.com/_xaMirx_)
-
-  </div>
 </div>
+
 <br>
 
 <!-- bc1q5lfnwak9y7cqe7v32a82vah2jyqq2thn9n6xaf -->

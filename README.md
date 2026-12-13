@@ -13,6 +13,12 @@ With 12+ years of engineering experience, my work spans software security, malwa
 I enjoy working at the intersection of **systems engineering and cybersecurity** — understanding how complex systems operate, identifying how they fail, and engineering solutions that make them more secure, reliable, and resilient.
 
 <br>
+
+### My Philosophy
+I value understanding systems beyond their interfaces.
+Whether it's designing a distributed processing pipeline, investigating a suspicious executable, building reliable backend infrastructure, or analyzing an application's security boundaries, I believe good engineering requires understanding both how things work and how they can fail.
+I enjoy solving difficult technical problems, exploring unfamiliar technologies, and turning complex engineering challenges into practical solutions.
+
 <div align="center">
 
 ## 🏆 Notable Projects 🏆
@@ -36,44 +42,39 @@ I enjoy working at the intersection of **systems engineering and cybersecurity**
 <br>
 <div align="center">
 
-## 🚀 Tools & Technologies Stack 🚀
+## 🚀 Technology Stack 🚀
 
-#### 🔹 Programming & Scripting 🔹
+#### 🔹 Languages & Development 🔹
 
-[![Go, Python, Django, C, Cpp, Bash, Powershell, Kotlin, Javascript, Typescript](https://skillicons.dev/icons?i=go,python,django,c,cpp,bash,powershell,kotlin,js,ts&theme=dark)](#-programming--scripting)
+[![Go, Python, Django, C, Cpp, Bash, Powershell, Kotlin](https://skillicons.dev/icons?i=go,python,django,c,cpp,bash,powershell,kotlin&theme=dark)](#-programming--scripting)
+
+#### 🔹 Web development 🔹
+
+[![Go Echo, Python Django, React.js, Next.js, Javascript, Typescript](https://skillicons.dev/icons?i=go,django,react,nextjs,js,ts&theme=dark)](#-programming--scripting)
 
 #### 🔹 Machine Learning 🔹
 
 [![Tensorflow, Pytorch, Scikit-Learn, Opencv](https://skillicons.dev/icons?i=tensorflow,pytorch,scikitlearn,opencv)](#-machine-learning)
 
-#### 🔹 Monitoring 🔹
+#### 🔹 Observability 🔹
 
 [![Elasticsearch, Grafana, Prometheus](https://skillicons.dev/icons?i=elasticsearch,grafana,prometheus)](#-monitoring)
 
-#### 🔹 DevOps 🔹
+#### 🔹 Infrastructure 🔹
 
 [![Docker, Kubernetes, Kafka, Terraform, Git, Gitlab, Jenkins](https://skillicons.dev/icons?i=docker,kubernetes,kafka,terraform,git,gitlab,jenkins)](#-devops)
 
-#### 🔹 OS-es I Like🔹
+#### 🔹 Operating System🔹
 
 [![x](https://skillicons.dev/icons?i=arch,kali,debian,windows)](#-os-es-i-like)
 
-#### 🔹 Databases I Use🔹
+#### 🔹 Databases & Storage🔹
 
 [![Postgres, Mysql, Mongodb, Redis](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis)](#-databases-i-use)
 
 <br>
 
-### Engineering Philosophy
-
-I value understanding systems beyond their interfaces.
-
-Whether it's designing a distributed processing pipeline, investigating a suspicious executable, building reliable backend infrastructure, or analyzing an application's security boundaries, I believe good engineering requires understanding both how things work and how they can fail.
-
-I enjoy solving difficult technical problems, exploring unfamiliar technologies, and turning complex engineering challenges into practical solutions.
-
 ## 📊 GitHub Stats & Activity 📊
-
 </div>
 
 <!--START_SECTION:waka-->

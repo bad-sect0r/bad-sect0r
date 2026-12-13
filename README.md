@@ -1,42 +1,27 @@
+<div>
 ### Security Engineer | Go | Backend & Distributed Systems | 
 [![Profile Views](https://komarev.com/ghpvc/?username=bad-sect0r&color=red&style=flat-square)](#) 
-<br>
-
-<div align="center">
-
-## 🔥 About Me 🔥
-
 </div>
 
+## 🔥 About Me
 I design and build security-focused software, distributed systems, and backend infrastructure.
 With 12+ years of engineering experience, my work spans software security, malware analysis, vulnerability intelligence, reverse engineering, backend architecture, and infrastructure engineering.
 I enjoy working at the intersection of **systems engineering and cybersecurity** — understanding how complex systems operate, identifying how they fail, and engineering solutions that make them more secure, reliable, and resilient.
-
-<br>
 
 ### My Philosophy
 I value understanding systems beyond their interfaces.
 Whether it's designing a distributed processing pipeline, investigating a suspicious executable, building reliable backend infrastructure, or analyzing an application's security boundaries, I believe good engineering requires understanding both how things work and how they can fail.
 I enjoy solving difficult technical problems, exploring unfamiliar technologies, and turning complex engineering challenges into practical solutions.
 
-<div align="center">
-
-## 🏆 Notable Projects 🏆
-
-</div>
+## 🏆 Notable Projects
 
 <img align='right' src='https://user-images.githubusercontent.com/5713670/87202985-820dcb80-c2b6-11ea-9f56-7ec461c497c3.gif' width='200"'>
 
-- 🏗️ **CourtHex:** a microservice-based threat detection sandbox + machine learning detection & enrichment
-- 🦠 **VulNo:** a vulnerability assesment platform + multiplatform native agent _(windows / linux)_
-- 🔥 **Pitchak:** a patch management app for linux
-- 🛡️ **SIEM:** on ELK Stack & Sigma Rules
-- 🐻 **Bearbados:** a semi-active honeypot system
+- 🏗️ **CourtHex:** A distributed malware analysis platform combining automated static and dynamic analysis, behavioral inspection, threat intelligence enrichment, and machine-learning-based malware classification.
+- 🦠 **VulNo:** A vulnerability intelligence and assessment platform focused on automated vulnerability discovery, CVE intelligence ingestion, correlation, and remediation workflows.
 - 🕵️ **Inspectrum:** malicious file spectrum detector (DNN + Steganography)
 - 👁️ **Accuro:** a software execution protection systems with FaceID authentication.
-- 📜 **Profanity/Vulgar Language Detection**
-- 🚀 **signature extractor & sign tool for Windows**
-- 📊 **monitoring and secure access tools, security testing tools, android toolbox apps and custom compilers**.
+- 📊 **Security Research & Tooling:** Development of reverse engineering utilities, executable analysis tools, software integrity verification systems, security monitoring pipelines, and cross-platform automation tooling.
 - 🦦 ...
 
 <br>

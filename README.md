@@ -14,7 +14,7 @@ I enjoy solving difficult technical problems, exploring unfamiliar technologies,
 
 <img align='right' src='https://user-images.githubusercontent.com/5713670/87202985-820dcb80-c2b6-11ea-9f56-7ec461c497c3.gif' width='200"'>
 
-- 🏗️ **CourtHex:** A distributed malware analysis platform combining automated static and dynamic analysis, behavioral inspection, threat intelligence enrichment, and machine-learning-based malware classification.
+- 🏗️ **CourtHex:** A distributed malware analysis platform combining automated static and dynamic analysis, behavioral inspection, threat intelligence enrichment, and ML-based malware classification.
 - 🦠 **VulNo:** A vulnerability intelligence and assessment platform focused on automated vulnerability discovery, CVE intelligence ingestion, correlation, and remediation workflows.
 - 🕵️ **Inspectrum:** malicious file spectrum detector (DNN + Steganography)
 - 👁️ **Accuro:** a software execution protection systems with FaceID authentication.
@@ -36,19 +36,19 @@ _Some professional projects and implementations are proprietary or subject to co
 [![React.js, Next.js, Javascript, Typescript](https://skillicons.dev/icons?i=react,nextjs,js,ts&theme=dark)](#-frontend)
 
 #### 🔹 Databases & Storage
-[![Postgres, Mysql, Mongodb, Redis](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis)](#-databasess--storage)
+[![Postgres, Mysql, Mongodb, Redis](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis)](#-databases--storage)
 
 #### 🔹 Observability
-[![Elasticsearch, Grafana, Prometheus](https://skillicons.dev/icons?i=elasticsearch,grafana,prometheus)](#-observability-)
+[![Elasticsearch, Grafana, Prometheus](https://skillicons.dev/icons?i=elasticsearch,grafana,prometheus)](#-observability)
 
 #### 🔹 Operating System
-[![x](https://skillicons.dev/icons?i=arch,kali,debian,windows)](#-operating-system-)
+[![x](https://skillicons.dev/icons?i=arch,kali,debian,windows)](#-operating-system)
 
 #### 🔹 Machine Learning
-[![Tensorflow, Pytorch, Scikit-Learn, Opencv](https://skillicons.dev/icons?i=tensorflow,pytorch,scikitlearn,opencv)](#-machine-learning-)
+[![Tensorflow, Pytorch, Scikit-Learn, Opencv](https://skillicons.dev/icons?i=tensorflow,pytorch,scikitlearn,opencv)](#-machine-learning)
 
 #### 🔹 Infrastructure
-[![Docker, Kubernetes, Kafka, Terraform, Git, Gitlab, Jenkins](https://skillicons.dev/icons?i=docker,kubernetes,kafka,terraform,git,gitlab,jenkins)](#-infrastructure-)
+[![Docker, Kubernetes, Kafka, Terraform, Git, Gitlab, Jenkins](https://skillicons.dev/icons?i=docker,kubernetes,kafka,terraform,git,gitlab,jenkins)](#-infrastructure)
 
 <br>
 

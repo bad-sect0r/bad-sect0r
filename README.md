@@ -1,7 +1,4 @@
-<div>
-### Security Engineer | Go | Backend & Distributed Systems | 
-[![Profile Views](https://komarev.com/ghpvc/?username=bad-sect0r&color=red&style=flat-square)](#) 
-</div>
+### Security Engineer | Go | Backend & Distributed Systems | [![Profile Views](https://komarev.com/ghpvc/?username=bad-sect0r&color=red&style=flat-square)](#)
 
 ## 🔥 About Me
 I design and build security-focused software, distributed systems, and backend infrastructure.

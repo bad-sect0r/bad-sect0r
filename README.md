@@ -1,4 +1,4 @@
-### Security Engineer | Go | Backend & Distributed Systems | [![Profile Views](https://komarev.com/ghpvc/?username=bad-sect0r&color=red&style=flat-square)](#)
+[![Profile Views](https://komarev.com/ghpvc/?username=bad-sect0r&color=red&style=flat-square)](#)
 
 ## 🔥 About Me
 I design and build security-focused software, distributed systems, and backend infrastructure.
@@ -27,32 +27,25 @@ I enjoy solving difficult technical problems, exploring unfamiliar technologies,
 ## 🚀 Technology Stack 🚀
 
 #### 🔹 Languages & Development 🔹
-
 [![Go, Python, Django, C, Cpp, Bash, Powershell, Kotlin](https://skillicons.dev/icons?i=go,python,django,c,cpp,bash,powershell,kotlin&theme=dark)](#-programming--scripting)
 
 #### 🔹 Web development 🔹
-
 [![Go Echo, Python Django, React.js, Next.js, Javascript, Typescript](https://skillicons.dev/icons?i=go,django,react,nextjs,js,ts&theme=dark)](#-programming--scripting)
 
-#### 🔹 Machine Learning 🔹
-
-[![Tensorflow, Pytorch, Scikit-Learn, Opencv](https://skillicons.dev/icons?i=tensorflow,pytorch,scikitlearn,opencv)](#-machine-learning)
+#### 🔹 Databases & Storage🔹
+[![Postgres, Mysql, Mongodb, Redis](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis)](#-databases-i-use)
 
 #### 🔹 Observability 🔹
-
 [![Elasticsearch, Grafana, Prometheus](https://skillicons.dev/icons?i=elasticsearch,grafana,prometheus)](#-monitoring)
 
 #### 🔹 Infrastructure 🔹
-
 [![Docker, Kubernetes, Kafka, Terraform, Git, Gitlab, Jenkins](https://skillicons.dev/icons?i=docker,kubernetes,kafka,terraform,git,gitlab,jenkins)](#-devops)
 
 #### 🔹 Operating System🔹
-
 [![x](https://skillicons.dev/icons?i=arch,kali,debian,windows)](#-os-es-i-like)
 
-#### 🔹 Databases & Storage🔹
-
-[![Postgres, Mysql, Mongodb, Redis](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis)](#-databases-i-use)
+#### 🔹 Machine Learning 🔹
+[![Tensorflow, Pytorch, Scikit-Learn, Opencv](https://skillicons.dev/icons?i=tensorflow,pytorch,scikitlearn,opencv)](#-machine-learning)
 
 <br>
 

@@ -20,7 +20,7 @@ I enjoy solving difficult technical problems, exploring unfamiliar technologies,
 - 👁️ **Accuro:** a software execution protection systems with FaceID authentication.
 - 📊 **Security Research & Tooling:** Development of reverse engineering utilities, executable analysis tools, software integrity verification systems, security monitoring pipelines, and cross-platform automation tooling.
 
-##### _Some professional projects and implementations are proprietary or subject to confidentiality obligations. Their public descriptions are intentionally limited to non-sensitive technical scope._
+_Some professional projects and implementations are proprietary or subject to confidentiality obligations. Their public descriptions are intentionally limited to non-sensitive technical scope._
 
 <br>
 
@@ -30,25 +30,25 @@ I enjoy solving difficult technical problems, exploring unfamiliar technologies,
 [![Go, Python, C, Cpp, Bash, Powershell, Kotlin](https://skillicons.dev/icons?i=go,python,c,cpp,bash,powershell,kotlin&theme=dark)](#-languages--development)
 
 #### 🔹 Backend & Communication
-[![Go Echo, Python Django, RabbitMQ, GraphQL, Nginx](https://skillicons.dev/icons?i=go,django,rabbitmq,graphql,nginx&theme=dark)](#-web--development)
+[![Go Echo, Python Django, RabbitMQ, GraphQL, Nginx](https://skillicons.dev/icons?i=go,django,rabbitmq,graphql,nginx&theme=dark)](#-backend--communication)
 
 #### 🔹 Frontend
-[![React.js, Next.js, Javascript, Typescript](https://skillicons.dev/icons?i=react,nextjs,js,ts&theme=dark)](#-web--development)
+[![React.js, Next.js, Javascript, Typescript](https://skillicons.dev/icons?i=react,nextjs,js,ts&theme=dark)](#-frontend)
 
 #### 🔹 Databases & Storage
-[![Postgres, Mysql, Mongodb, Redis](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis)](#-databases-i-use)
+[![Postgres, Mysql, Mongodb, Redis](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis)](#-databasess--storage)
 
 #### 🔹 Observability
-[![Elasticsearch, Grafana, Prometheus](https://skillicons.dev/icons?i=elasticsearch,grafana,prometheus)](#-monitoring)
-
-#### 🔹 Infrastructure
-[![Docker, Kubernetes, Kafka, Terraform, Git, Gitlab, Jenkins](https://skillicons.dev/icons?i=docker,kubernetes,kafka,terraform,git,gitlab,jenkins)](#-devops)
+[![Elasticsearch, Grafana, Prometheus](https://skillicons.dev/icons?i=elasticsearch,grafana,prometheus)](#-observability-)
 
 #### 🔹 Operating System
-[![x](https://skillicons.dev/icons?i=arch,kali,debian,windows)](#-os-es-i-like)
+[![x](https://skillicons.dev/icons?i=arch,kali,debian,windows)](#-operating-system-)
 
 #### 🔹 Machine Learning
-[![Tensorflow, Pytorch, Scikit-Learn, Opencv](https://skillicons.dev/icons?i=tensorflow,pytorch,scikitlearn,opencv)](#-machine-learning)
+[![Tensorflow, Pytorch, Scikit-Learn, Opencv](https://skillicons.dev/icons?i=tensorflow,pytorch,scikitlearn,opencv)](#-machine-learning-)
+
+#### 🔹 Infrastructure
+[![Docker, Kubernetes, Kafka, Terraform, Git, Gitlab, Jenkins](https://skillicons.dev/icons?i=docker,kubernetes,kafka,terraform,git,gitlab,jenkins)](#-infrastructure-)
 
 <br>
 

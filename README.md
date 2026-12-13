@@ -22,15 +22,14 @@ I enjoy solving difficult technical problems, exploring unfamiliar technologies,
 - 🦦 ...
 
 <br>
-<div align="center">
 
 ## 🚀 Technology Stack 🚀
 
 #### 🔹 Languages & Development 🔹
-[![Go, Python, Django, C, Cpp, Bash, Powershell, Kotlin](https://skillicons.dev/icons?i=go,python,django,c,cpp,bash,powershell,kotlin&theme=dark)](#-programming--scripting)
+[![Go, Python, C, Cpp, Bash, Powershell, Kotlin](https://skillicons.dev/icons?i=go,python,c,cpp,bash,powershell,kotlin&theme=dark)](#-languages--development)
 
 #### 🔹 Web development 🔹
-[![Go Echo, Python Django, React.js, Next.js, Javascript, Typescript](https://skillicons.dev/icons?i=go,django,react,nextjs,js,ts&theme=dark)](#-programming--scripting)
+[![Go Echo, Python Django, RabbitMQ, GraphQL, React.js, Next.js, Nginx, Javascript, Typescript](https://skillicons.dev/icons?i=go,django,rabbitmq,graphql,react,nextjs,nginx,js,ts&theme=dark)](#-web--development)
 
 #### 🔹 Databases & Storage🔹
 [![Postgres, Mysql, Mongodb, Redis](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis)](#-databases-i-use)
@@ -49,7 +48,7 @@ I enjoy solving difficult technical problems, exploring unfamiliar technologies,
 
 <br>
 
-## 📊 GitHub Stats & Activity 📊
+## 📊 Stats & Activity 📊
 </div>
 
 <!--START_SECTION:waka-->
@@ -125,15 +124,11 @@ C++                      1 repo              █░░░░░░░░░░�
 
 <br>
 
-<div align="center">
-
-## 📡 Contact Info 📡
+## 📡 Contact Info
 
 [![Gmail](https://skillicons.dev/icons?i=gmail&theme=dark)](mailto:amir.m.amiirii@gmail.com)
 [![Linkedin](https://skillicons.dev/icons?i=linkedin&theme=dark)](https://linkedin.com/in/am-amiri)
 [![Twitter](https://skillicons.dev/icons?i=twitter&theme=dark)](https://twitter.com/_xaMirx_)
-
-</div>
 
 <br>
 

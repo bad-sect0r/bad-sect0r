@@ -45,7 +45,6 @@ _Some professional projects and implementations are proprietary or subject to co
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 ![REST](https://img.shields.io/badge/REST%20APIs-005571?style=flat-square)
 ![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat-square&logo=google&logoColor=white)
 ![Protocol Buffers](https://img.shields.io/badge/Protocol%20Buffers-4285F4?style=flat-square&logo=google&logoColor=white)
@@ -69,26 +68,6 @@ _Some professional projects and implementations are proprietary or subject to co
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
 ![Meilisearch](https://img.shields.io/badge/Meilisearch-FF5CAA?style=flat-square&logo=meilisearch&logoColor=white)
 ![Amazon S3](https://img.shields.io/badge/Amazon%20S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
-
-
-#### 🔹 Cybersecurity & Reverse Engineering
-
-![IDA Pro](https://img.shields.io/badge/IDA%20Pro-444444?style=flat-square)
-![WinDbg](https://img.shields.io/badge/WinDbg-0078D6?style=flat-square&logo=windows&logoColor=white)
-![x64dbg](https://img.shields.io/badge/x64dbg-444444?style=flat-square)
-![Sigma](https://img.shields.io/badge/Sigma%20Rules-444444?style=flat-square)
-![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white)
-![Threat Modeling](https://img.shields.io/badge/Threat%20Modeling-8B0000?style=flat-square)
-![STRIDE](https://img.shields.io/badge/STRIDE-8B0000?style=flat-square)
-![DREAD](https://img.shields.io/badge/DREAD-8B0000?style=flat-square)
-
-#### 🔹 Security Standards & Compliance
-
-![NIST](https://img.shields.io/badge/NIST-003366?style=flat-square)
-![ISO 27001](https://img.shields.io/badge/ISO%2027001-005B96?style=flat-square)
-![CIS Controls](https://img.shields.io/badge/CIS%20Controls-00529B?style=flat-square)
-![GDPR](https://img.shields.io/badge/GDPR-003399?style=flat-square)
-![HIPAA](https://img.shields.io/badge/HIPAA-00796B?style=flat-square)
 
 #### 🔹 Operating Systems
 

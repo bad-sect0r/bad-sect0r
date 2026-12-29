@@ -115,7 +115,7 @@ _Some professional projects and implementations are proprietary or subject to co
 <!--START_SECTION:waka-->
 **🐱 My GitHub Data** 
 
-> 📦 458.8 kB Used in GitHub's Storage 
+> 📦 458.9 kB Used in GitHub's Storage 
  > 
 > 🏆 213 Contributions in the Year 2026
  > 
@@ -152,7 +152,8 @@ Sunday                   575 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Tehran
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+C                        11 mins             ██████████████████░░░░░░░   70.10 % 
+C++                      4 mins              ███████░░░░░░░░░░░░░░░░░░   29.90 % 
 ```
 
 **I Mostly Code in Go** 

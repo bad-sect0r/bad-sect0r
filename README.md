@@ -152,8 +152,8 @@ Sunday                   575 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Tehran
 
 💬 Programming Languages: 
-C                        11 mins             ██████████████████░░░░░░░   70.10 % 
-C++                      4 mins              ███████░░░░░░░░░░░░░░░░░░   29.90 % 
+C++                      15 mins             ██████████████░░░░░░░░░░░   57.45 % 
+C                        11 mins             ███████████░░░░░░░░░░░░░░   42.55 % 
 ```
 
 **I Mostly Code in Go** 

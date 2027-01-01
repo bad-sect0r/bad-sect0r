@@ -117,7 +117,7 @@ _Some professional projects and implementations are proprietary or subject to co
 
 > 📦 458.9 kB Used in GitHub's Storage 
  > 
-> 🏆 213 Contributions in the Year 2026
+> 🏆 0 Contributions in the Year 2027
  > 
 > 💼 Opted to Hire
  > 
@@ -152,8 +152,8 @@ Sunday                   575 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Tehran
 
 💬 Programming Languages: 
-C++                      15 mins             ██████████████░░░░░░░░░░░   57.45 % 
-C                        11 mins             ███████████░░░░░░░░░░░░░░   42.55 % 
+C++                      1 hr 12 mins        ████████████████░░░░░░░░░   65.84 % 
+C                        37 mins             █████████░░░░░░░░░░░░░░░░   34.16 % 
 ```
 
 **I Mostly Code in Go** 
